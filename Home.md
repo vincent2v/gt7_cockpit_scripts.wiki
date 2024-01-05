@@ -11,7 +11,8 @@ Hardware used:
 
 # Preparations (with a fresh installed RaspberryPi OS)
 
-## 1. To prevent Errors installing gt-telem via pip i had to run this command:
+## 1. Disabl some packet managing (i guess)
+ℹTo prevent Errors installing gt-telem via pip i had to run this command:
 `sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED`
 
 ℹDont worry, theres already a Backup there, which can be restored by typing:
