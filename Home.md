@@ -13,7 +13,9 @@ Hardware used:
 
 ## 1. To prevent Errors installing gt-telem via pip i had to run this command:
 `sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED`
+
 ℹDont worry, theres already a Backup there, which can be restored by typing:
+
 `sudo cp /usr/lib/python3.11/EXTERNALLY-MANAGED.orig /usr/lib/python3.11/EXTERNALLY-MANAGED`
 
 ## 2. Installing [gt-telem](https://github.com/RaceCrewAI/gt-telem):
