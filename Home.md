@@ -5,14 +5,16 @@ Since im a beginner and not really sure about what am doing here, this is more o
 
 
 Hardware used: 
-- Raspberry Pi 4B, 8GB (RaspberryPi OS Bookworm)
-- Dashboard Opel Astra G Coupé/Convertible 
+* Raspberry Pi 4B, 8GB (RaspberryPi OS Bookworm)
+* Dashboard Opel Astra G Coupé/Convertible 
 
 
 # Preparations (with a fresh installed RaspberryPi OS)
 
-## 1. Disabl some packet managing (i guess)
+## 1. Disable some packet managing (i guess)
+
 ℹTo prevent Errors installing gt-telem via pip i had to run this command:
+
 `sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED`
 
 ℹDont worry, theres already a Backup there, which can be restored by typing:
